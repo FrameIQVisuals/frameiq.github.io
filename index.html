@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FRAME IQ | Photography Studio</title>
+  <meta name="description" content="FRAME IQ - Creative Photography and Visual Studio. Capturing beautiful moments.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0b0b0b;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      border-bottom: 1px solid #252525;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .logo span {
+      color: #c9a46a;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 25px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #c9a46a;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(#0009, #000b),
+      url("https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=1600");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero p {
+      color: #c9a46a;
+      letter-spacing: 5px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(45px, 8vw, 85px);
+      letter-spacing: 5px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #c9a46a;
+    }
+
+    .hero h3 {
+      font-weight: normal;
+      color: #ddd;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      padding: 14px 30px;
+      border: 1px solid #c9a46a;
+      color: #c9a46a;
+      text-decoration: none;
+      letter-spacing: 2px;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      background: #c9a46a;
+      color: #000;
+    }
+
+    section {
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .section-title span {
+      color: #c9a46a;
+    }
+
+    .subtitle {
+      color: #aaa;
+      margin-bottom: 40px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .service {
+      padding: 35px 20px;
+      border: 1px solid #333;
+      background: #141414;
+    }
+
+    .service h3 {
+      color: #c9a46a;
+      margin-bottom: 15px;
+    }
+
+    .service p {
+      color: #aaa;
+      line-height: 1.7;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      transition: .4s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    .about {
+      color: #bbb;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.9;
+    }
+
+    .contact p {
+      color: #bbb;
+      margin: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #333;
+      color: #888;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">FRAME <span>IQ.</span></div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <p>WELCOME TO FRAME IQ</p>
+    <h1>CAPTURE <span>MOMENTS.</span></h1>
+    <h3>Every Picture Tells A Beautiful Story.</h3>
+    <a href="#gallery" class="btn">EXPLORE GALLERY</a>
+  </div>
+
+  <section id="services">
+    <h2 class="section-title">OUR <span>SERVICES</span></h2>
+    <p class="subtitle">Creative vision. Timeless memories.</p>
+
+    <div class="services">
+      <div class="service">
+        <h3>Portrait Photography</h3>
+        <p>Beautiful portraits that express personality.</p>
+      </div>
+
+      <div class="service">
+        <h3>Wedding Photography</h3>
+        <p>Capturing special moments and celebrations.</p>
+      </div>
+
+      <div class="service">
+        <h3>Event Photography</h3>
+        <p>Memories from every special occasion.</p>
+      </div>
+
+      <div class="service">
+        <h3>Creative Photography</h3>
+        <p>Unique ideas transformed into visuals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2 class="section-title">OUR <span>GALLERY</span></h2>
+    <p class="subtitle">A collection of beautiful frames.</p>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Portrait photography">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Wedding photography">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Nature photography">
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=700" alt="Camera photography">
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">ABOUT <span>US</span></h2>
+    <p class="about">
+      FRAME IQ is a creative photography and visual studio.
+      We believe every moment has a story worth capturing.
+      Our vision is to turn ordinary moments into extraordinary memories.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">GET IN <span>TOUCH</span></h2>
+    <p>Let's create something beautiful together.</p>
+    <p>Instagram: @frameiqvisuals</p>
+  </section>
+
+  <footer>
+    © 2026 FRAME IQ. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
