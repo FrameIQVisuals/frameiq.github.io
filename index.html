@@ -33,13 +33,17 @@
     }
 
     .logo {
-      font-size: 27px;
-      font-weight: bold;
-      letter-spacing: 3px;
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
     }
 
-    .logo span {
-      color: #c9a46a;
+    .logo img {
+      display: block;
+      width: 190px;
+      max-width: 42vw;
+      height: auto;
+      object-fit: contain;
     }
 
     nav a {
@@ -197,7 +201,9 @@
 <body>
 
   <header>
-    <div class="logo">FRAME <span>IQ.</span></div>
+    <a href="#home" class="logo" aria-label="FRAME IQ Visuals home">
+      <img src="frameiq-logo.svg" alt="FRAME IQ VISUALS — Capture, Create, Inspire">
+    </a>
 
     <nav>
       <a href="#home">Home</a>
