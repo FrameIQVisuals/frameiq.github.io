@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img" aria-labelledby="title desc">
+<title id="title">FRAME IQ VISUALS</title><desc id="desc">Minimal camera outline with FRAME IQ VISUALS wordmark in white and gold.</desc>
+<rect width="760" height="250" fill="none"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M90 76h122c24 0 31-36 57-36h83c24 0 35 36 58 36h42" stroke="#f4f4f4" stroke-width="7"/>
+<path d="M90 76h-15c-25 0-43 18-43 43v53" stroke="#f4f4f4" stroke-width="7"/>
+<path d="M255 101a73 73 0 0 1 146 0" stroke="#d8ad55" stroke-width="7"/>
+<path d="M340 40h36" stroke="#d8ad55" stroke-width="7"/>
+</g>
+<text x="90" y="169" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="300" letter-spacing="2" fill="#f5f5f5">FRAME</text>
+<text x="408" y="169" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="500" letter-spacing="1" fill="#d8ad55">IQ</text>
+<path d="M92 190h190M480 190h190" stroke="#d8ad55" stroke-width="2"/>
+<text x="380" y="208" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="13" fill="#f5f5f5">VISUALS</text>
+<text x="380" y="239" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="8" fill="#e8e8e8">CAPTURE • CREATE • INSPIRE</text>
+</svg>
